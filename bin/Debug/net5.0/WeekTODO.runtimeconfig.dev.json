@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\zorik\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\zorik\\.nuget\\packages"
+    ]
+  }
+}
